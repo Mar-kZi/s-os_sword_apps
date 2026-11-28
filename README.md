@@ -13,7 +13,7 @@ Supported Environments
 以下の機種のエミュレーターで動作確認を行っています。
 
 - MZ-1500
-- MZ-2000
+- MZ-2000/2200
 - MZ-2500
 - X1
 - X1turbo
